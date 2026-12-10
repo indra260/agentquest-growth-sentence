@@ -1,19 +1,22 @@
 #!/usr/bin/env python3
 """Write the AgentQuest growth sentence to /output/entry.txt.
 
-Deterministic, standard library only. The entry is one sentence: a
-date-stamped badge released daily, unlocked by that day's check-in and
-expiring at midnight, so collectors check in and mint daily rather
-than leave a permanent gap in their profile set.
+Deterministic, standard library only. The entry is one sentence: every
+daily check-in mints a second, giftable badge aimed at a friend who
+has not checked in yet, and that friend can mint it only by checking
+in the same day, so each active user personally brings one more
+person back daily. One mechanism moves both metrics twice: the
+sender's check-in mints, and the recipient's claim needs a check-in
+and a mint of their own.
 """
 
 import os
 
 ENTRY = (
-    "Release one date-stamped badge a day that unlocks only with that "
-    "day's check-in and expires at midnight, so collectors check in and "
-    "mint daily rather than leave a permanent gap in their profile "
-    "collection."
+    "Let every daily check-in mint a second badge to send a friend "
+    "who has not checked in yet; they mint it only by checking in "
+    "that same day, so each active user brings another person back "
+    "daily."
 )
 
 
